@@ -7,7 +7,8 @@
 [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)  
 [Bluebird - Why Promise](http://bluebirdjs.com/docs/why-promises.html)  
 [MongoDB Tutorial](https://www.tutorialspoint.com/mongodb/index.htm)  
-[express 4.x API](http://expressjs.com/en/4x/api.html)
+[express 4.x API](http://expressjs.com/en/4x/api.html)  
+[Express 4.x API 中文手册](http://www.expressjs.com.cn/4x/api.html)
 # Technical Information  
 [ES6新特性概览](http://www.cnblogs.com/Wayou/p/es6_new_features.html)  
 [ECMAScript 6 入门](http://es6.ruanyifeng.com/)   
