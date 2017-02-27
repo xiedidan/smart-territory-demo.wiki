@@ -15,3 +15,4 @@
 [ES6新特性概览](http://www.cnblogs.com/Wayou/p/es6_new_features.html)  
 [ECMAScript 6 入门](http://es6.ruanyifeng.com/)   
 [Git分支管理策略](http://www.ruanyifeng.com/blog/2012/07/git.html)  
+[JavaScript Source Map 详解](http://www.ruanyifeng.com/blog/2013/01/javascript_source_map.html)
